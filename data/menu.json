@@ -1,65 +1,65 @@
 {
-  "weekLabel": "Nov 29",
-  "deadline": "Thursday 9:00 AM",
-  "pickupSat": "",
-  "pickupSun": "4:00-6:00 PM",
+  "weekLabel": "Dec 5-6",
+  "deadline": "Wednesday 9:00 AM",
+  "pickupSat": "8:00-10:00 AM",
+  "pickupSun": "5:30-6:30 PM",
   "orderUrl": "https://radicato.goprep.com/customer/menu",
   "menuStatus": {
-    "closeAt": "2026-11-26T09:00:00-06:00",
+    "closeAt": "2026-12-02T09:00:00-06:00",
     "reopenAt": "2099-12-31T00:00:00-06:00",
     "reopenLabel": "each Friday"
   },
   "items": [
     {
       "tag": "Entree",
-      "name": "Rainbow Pasta & Chicken Bowl",
-      "desc": "The perfect dish to brighten up your day - it's light, refreshing, packed with good for you flavor, and ready to grab and go for all of your adventures!",
+      "name": "Sausage Penne Pasta Bowl",
+      "desc": "A delicious combination of pasta, Italian sausage, veggies, seasonings, and cheeses - sure to become a favorite at dinnertime!",
       "price": 10.0,
       "new": false
     },
     {
       "tag": "Entree",
-      "name": "Baked Caesar Salmon",
-      "desc": "Flaky, tender salmon, baked in the most creamy, delicious Caesar sauce - even if you think you don't like fish, this meal will change your mind! Served with roasted potatoes and seasonal veggies.",
-      "price": 12.0,
+      "name": "Nashville Hot Chicken Tenders",
+      "desc": "Spicy, flavorful, and high in protein, this chicken dish is anything but boring!! It's a guilt-free way to have a dish that is traditionally more indulgent. Served with dill pickles, this flavor combination is absolute fire!",
+      "price": 10.0,
       "new": false
     },
     {
       "tag": "Entree",
-      "name": "Pizza Mac and Cheese",
-      "desc": "Protein and flavor-packed - this is a creamy, dreamy way to get the best of two of your favorite comfort foods!",
-      "price": 10.0,
+      "name": "Smash Burger Bowl",
+      "desc": "A healthy burger-based bowl with a special sauce is the perfect way to get your burger fix with even more fresh veggies and flavor!",
+      "price": 11.0,
       "new": false
     },
     {
       "tag": "Breakfast",
-      "name": "Peanut Butter Cup Overnight Oats",
-      "desc": "Packed with protein, fiber, and the delicious flavor combo of peanut butter and chocolate - these are a delicious grab and go way to hit your goals!",
-      "price": 7.0,
-      "new": false
-    },
-    {
-      "tag": "Take & Bake",
-      "name": "Take & Bake Pizza Mac and Cheese",
-      "desc": "Protein and flavor-packed - this is a creamy, dreamy way to combine two classics into one new favorite dish!",
-      "price": 40.0,
-      "new": false,
-      "serves": "Serves 6"
-    },
-    {
-      "tag": "Snack",
-      "name": "Spiced Pear Parfait",
-      "desc": "Full of flavor and the warm spices of the season, this is a grown up way to enjoy some favorite seasonal flavors.",
-      "price": 6.0,
+      "name": "French Toast Bake",
+      "desc": "A protein-packed French toast option has arrived! Clocking in at 25g protein per serving, this breakfast treat is a sweet and satisfying way to start your day!",
+      "price": 10.0,
       "new": false
     },
     {
       "tag": "Soup",
-      "name": "Buffalo Chicken Chili",
-      "desc": "This creamy and tangy soup is sure to be a hit with buffalo chicken lovers; this is a great way to change up chili night!",
+      "name": "Potsticker Soup",
+      "desc": "Comforting, warming, and yet light and fresh - this is a soup that packs a protein and flavor-filled punch!",
       "price": 12.0,
       "new": false,
       "serves": "Serves 2"
+    },
+    {
+      "tag": "Snack",
+      "name": "Puppy Chow Energy Bites",
+      "desc": "We've taken a favorite indulgent snack and given it a healthful boost! A smart way to have a sweet treat or a midafternoon pick-me-up. At 5g protein per ball of goodness, these whole-food treats will treat your body well!",
+      "price": 6.0,
+      "new": false
+    },
+    {
+      "tag": "Take & Bake",
+      "name": "Take & Bake French Toast Bake",
+      "desc": "A protein-packed French toast option has arrived! Clocking in at 25g protein per serving, this breakfast treat is a sweet and satisfying way to start your day!",
+      "price": 40.0,
+      "new": false,
+      "serves": "Serves 6"
     }
   ]
 }
