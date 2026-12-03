@@ -1,65 +1,65 @@
 {
-  "weekLabel": "Dec 5-6",
+  "weekLabel": "Dec 12-13",
   "deadline": "Wednesday 9:00 AM",
   "pickupSat": "8:00-10:00 AM",
   "pickupSun": "5:30-6:30 PM",
   "orderUrl": "https://radicato.goprep.com/customer/menu",
   "menuStatus": {
-    "closeAt": "2026-12-02T09:00:00-06:00",
+    "closeAt": "2026-12-09T09:00:00-06:00",
     "reopenAt": "2099-12-31T00:00:00-06:00",
     "reopenLabel": "each Friday"
   },
   "items": [
     {
       "tag": "Entree",
-      "name": "Sausage Penne Pasta Bowl",
-      "desc": "A delicious combination of pasta, Italian sausage, veggies, seasonings, and cheeses - sure to become a favorite at dinnertime!",
+      "name": "Chicken Tamale Bowl",
+      "desc": "Tasty chicken and veggies paired with cheesy polenta -this dish is ridiculously delicious! Bite after bite, it will have you coming back for more.",
       "price": 10.0,
       "new": false
     },
     {
       "tag": "Entree",
-      "name": "Nashville Hot Chicken Tenders",
-      "desc": "Spicy, flavorful, and high in protein, this chicken dish is anything but boring!! It's a guilt-free way to have a dish that is traditionally more indulgent. Served with dill pickles, this flavor combination is absolute fire!",
+      "name": "Lemon Chicken Burger",
+      "desc": "This burger takes otherwise boring ground chicken and elevates it with bursts of fresh and bright rosemary and lemon.",
       "price": 10.0,
       "new": false
     },
     {
       "tag": "Entree",
-      "name": "Smash Burger Bowl",
-      "desc": "A healthy burger-based bowl with a special sauce is the perfect way to get your burger fix with even more fresh veggies and flavor!",
-      "price": 11.0,
+      "name": "Pad Thai Meatballs",
+      "desc": "Full of flavor, these chicken meatballs with broccoli and noodles will quickly become one of your favorite meals!",
+      "price": 10.0,
       "new": false
     },
     {
       "tag": "Breakfast",
-      "name": "French Toast Bake",
-      "desc": "A protein-packed French toast option has arrived! Clocking in at 25g protein per serving, this breakfast treat is a sweet and satisfying way to start your day!",
+      "name": "Farmer's Breakfast Bowl",
+      "desc": "All the classic breakfast favorites combined in one dish - scrambled eggs. crispy potatoes, peppers, bacon, a sprinkle of cheese and the kick of a sriracha aioli. This makes for a delicious and easy choice any time of day!",
       "price": 10.0,
       "new": false
     },
     {
-      "tag": "Soup",
-      "name": "Potsticker Soup",
-      "desc": "Comforting, warming, and yet light and fresh - this is a soup that packs a protein and flavor-filled punch!",
-      "price": 12.0,
+      "tag": "Take & Bake",
+      "name": "Take & Bake Chicken Parmesan Casserole",
+      "desc": "It's a comfort food favorite made healthier, but with all the traditional delicious flavor! Pop the container into your oven and have a 6-serving meal the whole family will love ready in under 30 minutes!",
+      "price": 40.0,
       "new": false,
-      "serves": "Serves 2"
+      "serves": "Serves 6"
     },
     {
       "tag": "Snack",
-      "name": "Puppy Chow Energy Bites",
-      "desc": "We've taken a favorite indulgent snack and given it a healthful boost! A smart way to have a sweet treat or a midafternoon pick-me-up. At 5g protein per ball of goodness, these whole-food treats will treat your body well!",
+      "name": "Roasted Cherry Yogurt Parfait",
+      "desc": "High in protein and flavor, this parfait has it all: honey-vanilla yogurt, roasted cherries, almonds and coconut. It's perfect as a snack, dessert, or breakfast!",
       "price": 6.0,
       "new": false
     },
     {
-      "tag": "Take & Bake",
-      "name": "Take & Bake French Toast Bake",
-      "desc": "A protein-packed French toast option has arrived! Clocking in at 25g protein per serving, this breakfast treat is a sweet and satisfying way to start your day!",
-      "price": 40.0,
+      "tag": "Soup",
+      "name": "Bacon Cheeseburger Soup",
+      "desc": "All the best flavors of an indulgent food in a high-protein, creamy, deliciously hearty soup!",
+      "price": 12.0,
       "new": false,
-      "serves": "Serves 6"
+      "serves": "Serves 2"
     }
   ]
 }
