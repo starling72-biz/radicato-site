@@ -1,62 +1,62 @@
 {
-  "weekLabel": "Dec 12-13",
+  "weekLabel": "Dec 19-20",
   "deadline": "Wednesday 9:00 AM",
   "pickupSat": "8:00-10:00 AM",
   "pickupSun": "5:30-6:30 PM",
   "orderUrl": "https://radicato.goprep.com/customer/menu",
   "menuStatus": {
-    "closeAt": "2026-12-09T09:00:00-06:00",
+    "closeAt": "2026-12-16T09:00:00-06:00",
     "reopenAt": "2099-12-31T00:00:00-06:00",
     "reopenLabel": "each Friday"
   },
   "items": [
     {
       "tag": "Entree",
-      "name": "Chicken Tamale Bowl",
-      "desc": "Tasty chicken and veggies paired with cheesy polenta -this dish is ridiculously delicious! Bite after bite, it will have you coming back for more.",
+      "name": "Chili Crisp Chicken and Green Bean Bowl",
+      "desc": "This protein packed bowl is filled with delicious umami flavor that is so good you better order more than one!",
       "price": 10.0,
       "new": false
     },
     {
       "tag": "Entree",
-      "name": "Lemon Chicken Burger",
-      "desc": "This burger takes otherwise boring ground chicken and elevates it with bursts of fresh and bright rosemary and lemon.",
-      "price": 10.0,
+      "name": "French Onion Pot Roast",
+      "desc": "Everything you love about two classics that we've combined into one comforting, filling, and melt in your mouth delicious meal!",
+      "price": 11.0,
       "new": false
     },
     {
       "tag": "Entree",
-      "name": "Pad Thai Meatballs",
-      "desc": "Full of flavor, these chicken meatballs with broccoli and noodles will quickly become one of your favorite meals!",
+      "name": "Tuscan Chicken",
+      "desc": "Making chicken breasts great again, this creamy sauce delivers on all of its promises and keeps you on track with a little ease and a whole lotta yum.",
       "price": 10.0,
       "new": false
     },
     {
       "tag": "Breakfast",
-      "name": "Farmer's Breakfast Bowl",
-      "desc": "All the classic breakfast favorites combined in one dish - scrambled eggs. crispy potatoes, peppers, bacon, a sprinkle of cheese and the kick of a sriracha aioli. This makes for a delicious and easy choice any time of day!",
-      "price": 10.0,
+      "name": "Biscoff Overnight Oats",
+      "desc": "Packed with protein, fiber, and an amazing cookie flavor - these are a delicious grab and go way to hit your goals!",
+      "price": 7.0,
       "new": false
     },
     {
       "tag": "Take & Bake",
-      "name": "Take & Bake Chicken Parmesan Casserole",
-      "desc": "It's a comfort food favorite made healthier, but with all the traditional delicious flavor! Pop the container into your oven and have a 6-serving meal the whole family will love ready in under 30 minutes!",
+      "name": "Take & Bake Jenny's Lasagna",
+      "desc": "A longtime favorite meal of Jenny's family, her handcrafted lasagna has all the layers of cheesy, saucy, noodle-y goodness you crave. Starting with a homemade meat sauce and layered with thoughtful additions that take a basic dish to another level, you don't want to miss the chance to get a piece of this!",
       "price": 40.0,
       "new": false,
       "serves": "Serves 6"
     },
     {
       "tag": "Snack",
-      "name": "Roasted Cherry Yogurt Parfait",
-      "desc": "High in protein and flavor, this parfait has it all: honey-vanilla yogurt, roasted cherries, almonds and coconut. It's perfect as a snack, dessert, or breakfast!",
+      "name": "Jingle Balls",
+      "desc": "All of your favorite holiday flavors gift-wrapped into one tasty mouthful! They're loaded with whole foods and so much goodness for your body! A healthy way to have a sweet treat or a midafternoon pick-me-up. At 5g protein per ball of goodness, these whole-food treats will treat your body well!",
       "price": 6.0,
       "new": false
     },
     {
       "tag": "Soup",
-      "name": "Bacon Cheeseburger Soup",
-      "desc": "All the best flavors of an indulgent food in a high-protein, creamy, deliciously hearty soup!",
+      "name": "Street Corn Chicken Chili",
+      "desc": "All the flavor of elote (street corn) in a bowl of chili. Smoky ground chicken, sweet corn and a creamy, bright broth that will make you want a second helping!",
       "price": 12.0,
       "new": false,
       "serves": "Serves 2"
