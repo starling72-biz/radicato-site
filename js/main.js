@@ -53,7 +53,7 @@ document.addEventListener("DOMContentLoaded", function () {
         grid.hidden = true;
         if (statusBox) statusBox.hidden = false;
         if (statusTitle) statusTitle.textContent = "Orders for this week are closed.";
-        if (closedMsg) closedMsg.textContent = "Next menu opens " + state.reopenDayName + ".";
+        if (closedMsg) closedMsg.textContent = "Next menu opens " + (state.reopenLabel || state.reopenDayName) + ".";
         if (statusCta) statusCta.hidden = true;
         if (weekLabel && data.weekLabel) weekLabel.textContent = "This Week · " + data.weekLabel;
         return;
@@ -178,13 +178,21 @@ document.addEventListener("DOMContentLoaded", function () {
     // An explicit reopenAt is honored only if it's within 14 days of the cutoff;
     // otherwise (e.g. a far-future placeholder) derive it from the weekly cycle.
     var maxGap = 14 * 86400000;
+    var explicitReopen = true;
     if (!reopenAt || isNaN(reopenAt) || reopenAt <= closeAt || reopenAt - closeAt > maxGap) {
       // reopenTime is accepted for compatibility; default is the start of reopenDay.
       reopenAt = deriveReopen(closeAt, dayName, ms.reopenTime || "00:00");
+      explicitReopen = false;
     }
     if (reopenAt) dayName = weekdayName(reopenAt);
-    if (reopenAt && now >= reopenAt) return { mode: "stale", reopenAt: reopenAt, reopenDayName: dayName };
-    return { mode: "closed", reopenAt: reopenAt, reopenDayName: dayName };
+    // An explicit reopenAt (e.g. a holiday gap) shows the full date: "Friday, December 25".
+    var reopenLabel = (reopenAt && explicitReopen) ? dayName + ", " + monthDay(reopenAt) : dayName;
+    if (reopenAt && now >= reopenAt) return { mode: "stale", reopenAt: reopenAt, reopenDayName: dayName, reopenLabel: reopenLabel };
+    return { mode: "closed", reopenAt: reopenAt, reopenDayName: dayName, reopenLabel: reopenLabel };
+  }
+
+  function monthDay(date) {
+    return new Intl.DateTimeFormat("en-US", { timeZone: TZ, month: "long", day: "numeric" }).format(date);
   }
 
   function weekdayName(date) {

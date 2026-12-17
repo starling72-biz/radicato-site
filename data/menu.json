@@ -6,7 +6,7 @@
   "orderUrl": "https://radicato.goprep.com/customer/menu",
   "menuStatus": {
     "closeAt": "2026-12-16T09:00:00-06:00",
-    "reopenAt": "2099-12-31T00:00:00-06:00",
+    "reopenAt": "2026-12-25T00:00:00-06:00",
     "reopenLabel": "each Friday"
   },
   "items": [
