@@ -1,62 +1,62 @@
 {
-  "weekLabel": "Dec 19-20",
+  "weekLabel": "Jan 2-3",
   "deadline": "Wednesday 9:00 AM",
   "pickupSat": "8:00-10:00 AM",
   "pickupSun": "5:30-6:30 PM",
   "orderUrl": "https://radicato.goprep.com/customer/menu",
   "menuStatus": {
-    "closeAt": "2026-12-16T09:00:00-06:00",
-    "reopenAt": "2026-12-25T00:00:00-06:00",
+    "closeAt": "2026-12-30T09:00:00-06:00",
+    "reopenAt": "2099-12-31T00:00:00-06:00",
     "reopenLabel": "each Friday"
   },
   "items": [
     {
       "tag": "Entree",
-      "name": "Chili Crisp Chicken and Green Bean Bowl",
-      "desc": "This protein packed bowl is filled with delicious umami flavor that is so good you better order more than one!",
+      "name": "Chicken Street Taco Bowl",
+      "desc": "We combine juicy, flavor-packed chicken with mexican street corn, rice and beans in a bowl that will blow your mind, but not your budget.",
       "price": 10.0,
       "new": false
     },
     {
       "tag": "Entree",
-      "name": "French Onion Pot Roast",
-      "desc": "Everything you love about two classics that we've combined into one comforting, filling, and melt in your mouth delicious meal!",
-      "price": 11.0,
+      "name": "Ben's Salmon Entree",
+      "desc": "The best preparation of salmon created by the best culinary school graduate we know, Ben's salmon is a must-try. Even if you think you don't like fish, this meal will change your mind! The vegetable may change depending on seasonal availability.",
+      "price": 12.0,
       "new": false
     },
     {
       "tag": "Entree",
-      "name": "Tuscan Chicken",
-      "desc": "Making chicken breasts great again, this creamy sauce delivers on all of its promises and keeps you on track with a little ease and a whole lotta yum.",
+      "name": "Chicken Pesto Bake",
+      "desc": "This chicken with pesto, sun-dried tomatoes, and bell peppers in a creamy garlic sauce is simply amazing. The flavorful sauce infuses every single bite of this favorite your whole family will love!",
       "price": 10.0,
       "new": false
     },
     {
       "tag": "Breakfast",
-      "name": "Biscoff Overnight Oats",
-      "desc": "Packed with protein, fiber, and an amazing cookie flavor - these are a delicious grab and go way to hit your goals!",
-      "price": 7.0,
+      "name": "Broccoli Cheddar Frittata",
+      "desc": "Fluffy and flavorful, this frittata will help you start your day STRONG with an easy and tasty way to get your vegetables in!",
+      "price": 10.0,
       "new": false
     },
     {
       "tag": "Take & Bake",
-      "name": "Take & Bake Jenny's Lasagna",
-      "desc": "A longtime favorite meal of Jenny's family, her handcrafted lasagna has all the layers of cheesy, saucy, noodle-y goodness you crave. Starting with a homemade meat sauce and layered with thoughtful additions that take a basic dish to another level, you don't want to miss the chance to get a piece of this!",
+      "name": "Take & Bake Chicken Pesto Bake",
+      "desc": "This chicken with pesto, sun-dried tomatoes, and bell peppers in a creamy garlic sauce is simply amazing. The flavorful sauce infuses every single bite of this favorite your whole family will love!",
       "price": 40.0,
       "new": false,
       "serves": "Serves 6"
     },
     {
       "tag": "Snack",
-      "name": "Jingle Balls",
-      "desc": "All of your favorite holiday flavors gift-wrapped into one tasty mouthful! They're loaded with whole foods and so much goodness for your body! A healthy way to have a sweet treat or a midafternoon pick-me-up. At 5g protein per ball of goodness, these whole-food treats will treat your body well!",
+      "name": "Mixed Berry Parfait with Radicato Granola",
+      "desc": "Full of the fresh flavors of the season, this is a grown up way to enjoy a protein-packed sweet treat on the go!",
       "price": 6.0,
       "new": false
     },
     {
       "tag": "Soup",
-      "name": "Street Corn Chicken Chili",
-      "desc": "All the flavor of elote (street corn) in a bowl of chili. Smoky ground chicken, sweet corn and a creamy, bright broth that will make you want a second helping!",
+      "name": "Creamy Red Pepper and Feta Bisque",
+      "desc": "This creamy and delicious Red Pepper and Feta Bisque is like a good tomato soup's more interesting cousin. Hints of sweet from the peppers, salty tang from the feta, and a few secret ingredients to bump up its nutritional profile make it a soup you will not want to miss.",
       "price": 12.0,
       "new": false,
       "serves": "Serves 2"
