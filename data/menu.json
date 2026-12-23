@@ -58,7 +58,7 @@
       "name": "Creamy Red Pepper and Feta Bisque",
       "desc": "This creamy and delicious Red Pepper and Feta Bisque is like a good tomato soup's more interesting cousin. Hints of sweet from the peppers, salty tang from the feta, and a few secret ingredients to bump up its nutritional profile make it a soup you will not want to miss.",
       "price": 12.0,
-      "new": false,
+      "new": true,
       "serves": "Serves 2"
     }
   ]
