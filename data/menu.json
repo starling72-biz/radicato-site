@@ -1,64 +1,71 @@
 {
-  "weekLabel": "Jan 2-3",
+  "weekLabel": "Jan 9-10",
   "deadline": "Wednesday 9:00 AM",
   "pickupSat": "8:00-10:00 AM",
   "pickupSun": "5:30-6:30 PM",
   "orderUrl": "https://radicato.goprep.com/customer/menu",
   "menuStatus": {
-    "closeAt": "2026-12-30T09:00:00-06:00",
+    "closeAt": "2027-01-06T09:00:00-06:00",
     "reopenAt": "2099-12-31T00:00:00-06:00",
     "reopenLabel": "each Friday"
   },
   "items": [
     {
       "tag": "Entree",
-      "name": "Chicken Street Taco Bowl",
-      "desc": "We combine juicy, flavor-packed chicken with mexican street corn, rice and beans in a bowl that will blow your mind, but not your budget.",
-      "price": 10.0,
+      "name": "Barbacoa Beef Burrito Bowl",
+      "desc": "This barbacoa meat is literally melt-in-your-mouth tender, and the flavor…. oh man the flavor!  Rich and savory, with just enough spice to make your mouth wake up and say hello, but not so much that you’re sweating and diving for the nearest glass of water. Served with rice, black beans, and pico de gallo, this bowl will turn up your taco Tuesday!",
+      "price": 11.0,
       "new": false
     },
     {
       "tag": "Entree",
-      "name": "Ben's Salmon Entree",
-      "desc": "The best preparation of salmon created by the best culinary school graduate we know, Ben's salmon is a must-try. Even if you think you don't like fish, this meal will change your mind! The vegetable may change depending on seasonal availability.",
+      "name": "Lemon Pepper Chicken",
+      "desc": "Light, citrusy, and bright - this dish is a tasty mix of juicy chicken, perfectly roasted potatoes and seasonal veggies that will leave you licking your lips!",
+      "price": 10.0,
+      "new": true
+    },
+    {
+      "tag": "Salad",
+      "name": "Mediterranean Farro Salad",
+      "desc": "Bright, crunchy, nutty, and delicious, this salad combines nutty farro, a lemony Greek vinaigrette, crisp vegetables, and creamy feta for a perfect salad you can grab and take with you anywhere!",
+      "price": 10.0,
+      "new": true
+    },
+    {
+      "tag": "Salad",
+      "name": "Chicken Mediterranean Farro Salad",
+      "desc": "Bright, crunchy, nutty, and delicious, this salad combines juicy chicken, nutty farro, a lemony Greek vinaigrette, crisp vegetables, and creamy feta for a perfect salad you can grab and take with you anywhere!",
       "price": 12.0,
-      "new": false
-    },
-    {
-      "tag": "Entree",
-      "name": "Chicken Pesto Bake",
-      "desc": "This chicken with pesto, sun-dried tomatoes, and bell peppers in a creamy garlic sauce is simply amazing. The flavorful sauce infuses every single bite of this favorite your whole family will love!",
-      "price": 10.0,
-      "new": false
+      "new": true
     },
     {
       "tag": "Breakfast",
-      "name": "Broccoli Cheddar Frittata",
-      "desc": "Fluffy and flavorful, this frittata will help you start your day STRONG with an easy and tasty way to get your vegetables in!",
-      "price": 10.0,
+      "name": "Blueberry Cheesecake Overnight Oats",
+      "desc": "So fresh and bright - these are a delicious grab and go way to hit your goals!",
+      "price": 7.0,
       "new": false
     },
     {
       "tag": "Take & Bake",
-      "name": "Take & Bake Chicken Pesto Bake",
-      "desc": "This chicken with pesto, sun-dried tomatoes, and bell peppers in a creamy garlic sauce is simply amazing. The flavorful sauce infuses every single bite of this favorite your whole family will love!",
+      "name": "Take & Bake Enchilada Chicken & Rice Casserole (6 servings)",
+      "desc": "Simple and nostalgic - fresh and juicy chicken, black beans, corn, cheese and rice come together in this dish that will take you back and keep you moving forward on your goals.",
       "price": 40.0,
       "new": false,
       "serves": "Serves 6"
     },
     {
       "tag": "Snack",
-      "name": "Mixed Berry Parfait with Radicato Granola",
-      "desc": "Full of the fresh flavors of the season, this is a grown up way to enjoy a protein-packed sweet treat on the go!",
+      "name": "S'Mores Energy Bites",
+      "desc": "Based on our original recipe - these are like sitting around a campfire but without the smoke! They're loaded with whole foods and so much goodness for your body! A healthy way to have a sweet treat or a midafternoon pick-me-up.",
       "price": 6.0,
       "new": false
     },
     {
       "tag": "Soup",
-      "name": "Creamy Red Pepper and Feta Bisque",
-      "desc": "This creamy and delicious Red Pepper and Feta Bisque is like a good tomato soup's more interesting cousin. Hints of sweet from the peppers, salty tang from the feta, and a few secret ingredients to bump up its nutritional profile make it a soup you will not want to miss.",
+      "name": "Chicken Parmesan Soup",
+      "desc": "It's a me - comfort food! Enjoy everything you love about chicken parm in this creamy chicken soup that's lightened up, yet loaded with flavor!",
       "price": 12.0,
-      "new": true,
+      "new": false,
       "serves": "Serves 2"
     }
   ]
